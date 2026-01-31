@@ -1,0 +1,85 @@
+
+.FOTKA{
+ width: 100px;   
+ height: 100px;
+}
+header {
+    background-color: orange;
+}
+a:focus {
+    background-color: palegreen;
+    color: navy;
+}
+
+a:hover {
+    color: darkorange;
+    background-color: lightblue;
+}
+:visited {
+    color: gray;
+}
+.gallery {
+    border-top: 3px solid blueviolet;
+    border-bottom: 3px solid blueviolet;
+    justify-content: center;
+    display: flex; 
+    width: 100px;
+    height: 100px;
+}
+
+nav {
+    border-top: 3px solid blueviolet;
+    border-bottom: 3px solid blueviolet;
+    display: flex;
+    justify-content: space-between;
+    background-color: aquamarine;
+}
+
+.p{
+    font-size: 30px;
+    color: blueviolet;
+}
+.nav-link {
+    text-decoration: none;
+    color:blueviolet;
+    margin: 40px;
+    padding: 20px;
+    font-size: 30px;
+}
+
+h1 {
+    text-align: center;
+    color: yellowgreen;
+}
+
+p {
+    font-size: 20px;
+}
+
+.phone {
+    justify-content: center;
+    display: flex; 
+    width: 200px;
+    height: 100px;
+    border-top: 3px solid royalblue;
+    border-bottom: 3px solid royalblue;
+}
+.r{
+    color: royalblue;
+    font-size: 30px;
+}
+.article-but {
+    
+}
+
+footer {
+   background-color: yellowgreen;
+}
+main{
+    background-color: red;
+}
+
+footer p {
+    color: navy;
+    font-size: 30px;
+}
